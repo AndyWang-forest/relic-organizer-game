@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>遗物整理师</title>
+    <link rel="stylesheet" href="../../dist/styles.css" />
+  <style>
+      html,
+      body {
+        width: 1080px;
+        height: 1920px;
+        min-height: 1920px;
+        overflow: hidden;
+      }
+
+      .app {
+        width: 1080px !important;
+        max-width: 1080px !important;
+        margin: 0 !important;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="app" aria-live="polite">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">RAIN ARCHIVE</p>
+          <h1>遗物整理师</h1>
+        </div>
+        <div class="day-card">
+          <span>委托</span>
+          <strong id="caseIndex">1/3</strong>
+        </div>
+      </section>
+
+      <section class="case-panel">
+        <div class="case-head">
+          <div>
+            <p id="caseTag" class="tag">雨夜失物柜</p>
+            <h2 id="caseTitle">正在开箱</h2>
+          </div>
+          <button id="resetBtn" class="icon-btn" type="button" aria-label="重新开始">↺</button>
+        </div>
+        <p id="caseIntro" class="intro"></p>
+        <div class="meter" aria-label="整理进度">
+          <span id="meterFill"></span>
+        </div>
+        <p id="meterText" class="meter-text">整理 0/0 件遗物</p>
+      </section>
+
+      <section class="items-panel">
+        <div class="section-title">
+          <span>遗物箱</span>
+          <small>点选一件遗物，再放入下方区域</small>
+        </div>
+        <div id="itemsGrid" class="items-grid"></div>
+      </section>
+
+      <section class="sort-panel">
+        <button class="drop-zone" type="button" data-zone="timeline">
+          <span>时间线</span>
+          <strong id="timelineCount">0</strong>
+        </button>
+        <button class="drop-zone" type="button" data-zone="person">
+          <span>人物线索</span>
+          <strong id="personCount">0</strong>
+        </button>
+        <button class="drop-zone" type="button" data-zone="return">
+          <span>归还箱</span>
+          <strong id="returnCount">0</strong>
+        </button>
+      </section>
+
+      <section class="desk-panel">
+        <div class="section-title">
+          <span>档案判断</span>
+          <small id="selectedHint">尚未选择遗物</small>
+        </div>
+        <div id="clueLog" class="clue-log"></div>
+      </section>
+
+      <section class="decision-panel">
+        <div class="section-title">
+          <span>归还给谁</span>
+          <small>整理足够线索后结案</small>
+        </div>
+        <div id="choices" class="choices"></div>
+        <button id="submitBtn" class="primary-btn" type="button" disabled>提交归还决定</button>
+      </section>
+
+      <section class="result-panel">
+        <p class="tag">ARCHIVE CONSOLE</p>
+        <h2 id="resultTitle">等待整理</h2>
+        <p id="resultText">先把遗物放入时间线、人物线索或归还箱。每件东西都有重量，别让它们一直留在雨里。</p>
+      </section>
+    </main>
+    <script src="../../dist/game.js"></script>
+  </body>
+</html>

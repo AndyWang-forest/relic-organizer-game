@@ -1,0 +1,8 @@
+{
+  "appId": "com.rainarchive.relicorganizer",
+  "appName": "遗物整理师",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

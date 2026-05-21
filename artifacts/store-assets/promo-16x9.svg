@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060712"/>
+      <stop offset="0.42" stop-color="#10242b"/>
+      <stop offset="1" stop-color="#24141e"/>
+    </linearGradient>
+    <radialGradient id="cyan" cx="24%" cy="20%" r="48%">
+      <stop offset="0" stop-color="#67e8f9" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose" cx="82%" cy="18%" r="45%">
+      <stop offset="0" stop-color="#fb7185" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#fb7185" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#cyan)"/>
+  <rect width="1920" height="1080" fill="url(#rose)"/>
+  <g opacity="0.24" stroke="#67e8f9" stroke-width="2">
+    <path d="M90 0v1080"/><path d="M148 0v1080"/><path d="M206 0v1080"/><path d="M264 0v1080"/><path d="M322 0v1080"/><path d="M380 0v1080"/><path d="M438 0v1080"/><path d="M496 0v1080"/><path d="M554 0v1080"/><path d="M612 0v1080"/><path d="M670 0v1080"/><path d="M728 0v1080"/><path d="M786 0v1080"/><path d="M844 0v1080"/><path d="M902 0v1080"/><path d="M960 0v1080"/><path d="M1018 0v1080"/><path d="M1076 0v1080"/><path d="M1134 0v1080"/><path d="M1192 0v1080"/><path d="M1250 0v1080"/><path d="M1308 0v1080"/><path d="M1366 0v1080"/><path d="M1424 0v1080"/><path d="M1482 0v1080"/><path d="M1540 0v1080"/><path d="M1598 0v1080"/><path d="M1656 0v1080"/><path d="M1714 0v1080"/><path d="M1772 0v1080"/><path d="M1830 0v1080"/><path d="M1888 0v1080"/><path d="M1946 0v1080"/><path d="M2004 0v1080"/>
+    <path d="M0 78h1920"/><path d="M0 140h1920"/><path d="M0 202h1920"/><path d="M0 264h1920"/><path d="M0 326h1920"/><path d="M0 388h1920"/><path d="M0 450h1920"/><path d="M0 512h1920"/><path d="M0 574h1920"/><path d="M0 636h1920"/><path d="M0 698h1920"/><path d="M0 760h1920"/><path d="M0 822h1920"/><path d="M0 884h1920"/><path d="M0 946h1920"/><path d="M0 1008h1920"/>
+  </g>
+  <g opacity="0.34" stroke="#e5edf7" stroke-width="2" stroke-linecap="round">
+    <path d="M20 20l-34 61.2"/><path d="M193 117l-46 82.8"/><path d="M366 214l-58 104.4"/><path d="M539 311l-70 126"/><path d="M712 408l-82 147.6"/><path d="M885 505l-34 61.2"/><path d="M1058 602l-46 82.8"/><path d="M1231 699l-58 104.4"/><path d="M1404 796l-70 126"/><path d="M1577 893l-82 147.6"/><path d="M1750 990l-34 61.2"/><path d="M43 77l-46 82.8"/><path d="M216 174l-58 104.4"/><path d="M389 271l-70 126"/><path d="M562 368l-82 147.6"/><path d="M735 465l-34 61.2"/><path d="M908 562l-46 82.8"/><path d="M1081 659l-58 104.4"/><path d="M1254 756l-70 126"/><path d="M1427 853l-82 147.6"/><path d="M1600 950l-34 61.2"/><path d="M1773 37l-46 82.8"/><path d="M66 134l-58 104.4"/><path d="M239 231l-70 126"/><path d="M412 328l-82 147.6"/><path d="M585 425l-34 61.2"/><path d="M758 522l-46 82.8"/><path d="M931 619l-58 104.4"/><path d="M1104 716l-70 126"/><path d="M1277 813l-82 147.6"/><path d="M1450 910l-34 61.2"/><path d="M1623 1007l-46 82.8"/><path d="M1796 94l-58 104.4"/><path d="M89 191l-70 126"/><path d="M262 288l-82 147.6"/><path d="M435 385l-34 61.2"/><path d="M608 482l-46 82.8"/><path d="M781 579l-58 104.4"/><path d="M954 676l-70 126"/><path d="M1127 773l-82 147.6"/><path d="M1300 870l-34 61.2"/><path d="M1473 967l-46 82.8"/><path d="M1646 54l-58 104.4"/><path d="M1819 151l-70 126"/><path d="M112 248l-82 147.6"/><path d="M285 345l-34 61.2"/><path d="M458 442l-46 82.8"/><path d="M631 539l-58 104.4"/><path d="M804 636l-70 126"/><path d="M977 733l-82 147.6"/><path d="M1150 830l-34 61.2"/><path d="M1323 927l-46 82.8"/><path d="M1496 1024l-58 104.4"/><path d="M1669 111l-70 126"/><path d="M1842 208l-82 147.6"/><path d="M135 305l-34 61.2"/><path d="M308 402l-46 82.8"/><path d="M481 499l-58 104.4"/><path d="M654 596l-70 126"/><path d="M827 693l-82 147.6"/><path d="M1000 790l-34 61.2"/><path d="M1173 887l-46 82.8"/><path d="M1346 984l-58 104.4"/><path d="M1519 71l-70 126"/><path d="M1692 168l-82 147.6"/><path d="M1865 265l-34 61.2"/><path d="M158 362l-46 82.8"/><path d="M331 459l-58 104.4"/><path d="M504 556l-70 126"/><path d="M677 653l-82 147.6"/><path d="M850 750l-34 61.2"/><path d="M1023 847l-46 82.8"/><path d="M1196 944l-58 104.4"/><path d="M1369 31l-70 126"/><path d="M1542 128l-82 147.6"/><path d="M1715 225l-34 61.2"/>
+  </g>
+  <g transform="translate(126 142)">
+    <text x="0" y="144" fill="#edf6ff" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="150" font-weight="900">遗物整理师</text>
+  </g>
+  <g transform="translate(1020 170)">
+    <g transform="translate(70 115) rotate(-8 132 190)">
+      <rect x="0" y="0" width="264" height="380" rx="28" fill="#101923" stroke="#67e8f9" stroke-opacity="0.48" stroke-width="4" filter="url(#glow)"/>
+      <rect x="24" y="24" width="216" height="332" rx="18" fill="none" stroke="#f8cf72" stroke-opacity="0.42" stroke-width="3"/>
+      <text x="132" y="218" text-anchor="middle" font-size="112">📦</text>
+    </g><g transform="translate(305 48) rotate(5 132 190)">
+      <rect x="0" y="0" width="264" height="380" rx="28" fill="#101923" stroke="#67e8f9" stroke-opacity="0.48" stroke-width="4" filter="url(#glow)"/>
+      <rect x="24" y="24" width="216" height="332" rx="18" fill="none" stroke="#f8cf72" stroke-opacity="0.42" stroke-width="3"/>
+      <text x="132" y="218" text-anchor="middle" font-size="112">🎧</text>
+    </g><g transform="translate(538 122) rotate(12 132 190)">
+      <rect x="0" y="0" width="264" height="380" rx="28" fill="#101923" stroke="#67e8f9" stroke-opacity="0.48" stroke-width="4" filter="url(#glow)"/>
+      <rect x="24" y="24" width="216" height="332" rx="18" fill="none" stroke="#f8cf72" stroke-opacity="0.42" stroke-width="3"/>
+      <text x="132" y="218" text-anchor="middle" font-size="112">📷</text>
+    </g>
+  </g>
+</svg>

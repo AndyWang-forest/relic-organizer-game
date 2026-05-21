@@ -1,0 +1,13 @@
+{
+  "gameName": "遗物整理师",
+  "packageName": "com.rainarchive.relicorganizer",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "operatorName": "锅崽科技",
+  "privacyUrl": "",
+  "hasOnlineAiSynthesis": false,
+  "hasAccountSystem": false,
+  "hasPayments": false,
+  "hasAds": false,
+  "distributionMode": "TapPlay"
+}

@@ -1,0 +1,10 @@
+# Copy these values into a local, untracked signing properties file.
+# Recommended path:
+# ~/.codex/android-signing/relic-organizer-signing.properties
+#
+# Do not commit a real keystore or real passwords.
+
+storeFile=/absolute/path/to/relic-organizer-upload.keystore
+storePassword=replace-with-keystore-password
+keyAlias=relic-organizer-upload
+keyPassword=replace-with-key-password
